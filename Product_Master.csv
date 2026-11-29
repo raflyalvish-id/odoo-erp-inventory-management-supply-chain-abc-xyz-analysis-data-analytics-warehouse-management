@@ -1,0 +1,36 @@
+id,SKU,Product_Name,Product_Category,Unit_Cost,Shelf_Life_Months,vendor,lead time,company_id,barcode,Selling_Price,Route
+SKU-SKC-001,SKU-SKC-001,Hydrating Hyaluronic Serum 30ml,All / Finished Goods / Skincare / Serum & Treatment,38000,720,PT. Maklon Kosmetik Nusantara,21,PT. Lumina Botanica & Apparel,SKU-SKC-001,129000,Buy
+SKU-SKC-002,SKU-SKC-002,Niacinamide Brightening Serum 30ml,All / Finished Goods / Skincare / Serum & Treatment,40000,720,PT. Maklon Kosmetik Nusantara,21,PT. Lumina Botanica & Apparel,SKU-SKC-002,135000,Buy
+SKU-SKC-003,SKU-SKC-003,Retinol Anti-Aging Serum 20ml,All / Finished Goods / Skincare / Serum & Treatment,58000,360,PT. Maklon Kosmetik Nusantara,21,PT. Lumina Botanica & Apparel,SKU-SKC-003,189000,Buy
+SKU-SKC-004,SKU-SKC-004,Gentle Facial Cleanser 100ml,All / Finished Goods / Skincare / Cleanser & Toner,19000,720,PT. Maklon Kosmetik Nusantara,21,PT. Lumina Botanica & Apparel,SKU-SKC-004,79000,Buy
+SKU-SKC-005,SKU-SKC-005,Salicylic Acid Acne Cleanser 100ml,All / Finished Goods / Skincare / Cleanser & Toner,22000,720,PT. Maklon Kosmetik Nusantara,21,PT. Lumina Botanica & Apparel,SKU-SKC-005,85000,Buy
+SKU-SKC-006,SKU-SKC-006,Centella Soothing Toner 150ml,All / Finished Goods / Skincare / Cleanser & Toner,29000,720,CV. Beauty Skincare Lab,14,PT. Lumina Botanica & Apparel,SKU-SKC-006,99000,Buy
+SKU-SKC-007,SKU-SKC-007,AHA BHA Exfoliating Toner 100ml,All / Finished Goods / Skincare / Cleanser & Toner,36000,360,CV. Beauty Skincare Lab,14,PT. Lumina Botanica & Apparel,SKU-SKC-007,115000,Buy
+SKU-SKC-008,SKU-SKC-008,Daily Sunscreen SPF 50 PA++++ 30g,All / Finished Goods / Skincare / Sun & Moisturizer,48000,720,CV. Beauty Skincare Lab,14,PT. Lumina Botanica & Apparel,SKU-SKC-008,149000,Buy
+SKU-SKC-009,SKU-SKC-009,Tinted Sunscreen SPF 40 30g,All / Finished Goods / Skincare / Sun & Moisturizer,53000,720,CV. Beauty Skincare Lab,14,PT. Lumina Botanica & Apparel,SKU-SKC-009,159000,Buy
+SKU-SKC-010,SKU-SKC-010,Ceramide Barrier Moisturizer 50g,All / Finished Goods / Skincare / Sun & Moisturizer,43000,720,CV. Beauty Skincare Lab,14,PT. Lumina Botanica & Apparel,SKU-SKC-010,139000,Buy
+SKU-SKC-011,SKU-SKC-011,Aloe Vera Soothing Gel 250ml,All / Finished Goods / Skincare / Sun & Moisturizer,14000,1080,PT. Maklon Kosmetik Nusantara,21,PT. Lumina Botanica & Apparel,SKU-SKC-011,65000,Buy
+SKU-SKC-012,SKU-SKC-012,Vitamin C Glow Serum 30ml,All / Finished Goods / Skincare / Serum & Treatment,47000,360,PT. Maklon Kosmetik Nusantara,21,PT. Lumina Botanica & Apparel,SKU-SKC-012,149000,Buy
+SKU-SKC-013,SKU-SKC-013,Mugwort Clay Mask 50g,All / Finished Goods / Skincare / Cleanser & Toner,28000,720,PT. Maklon Kosmetik Nusantara,21,PT. Lumina Botanica & Apparel,SKU-SKC-013,89000,Buy
+SKU-SKC-014,SKU-SKC-014,Peptide Firming Eye Cream 15g,All / Finished Goods / Skincare / Serum & Treatment,38000,540,PT. Maklon Kosmetik Nusantara,21,PT. Lumina Botanica & Apparel,SKU-SKC-014,129000,Buy
+SKU-SKC-015,SKU-SKC-015,Berry Overnight Lip Mask 10g,All / Finished Goods / Skincare / Sun & Moisturizer,10000,1080,PT. Maklon Kosmetik Nusantara,21,PT. Lumina Botanica & Apparel,SKU-SKC-015,55000,Buy
+SKU-FSH-001,SKU-FSH-001,Basic Oversized Tee - Black,All / Finished Goods / Fashion / Tops & Outerwear,35000,0,Guangzhou Apparel Export Ltd.,45,PT. Lumina Botanica & Apparel,SKU-FSH-001,99000,Buy
+SKU-FSH-002,SKU-FSH-002,Basic Oversized Tee - White,All / Finished Goods / Fashion / Tops & Outerwear,35000,0,Guangzhou Apparel Export Ltd.,45,PT. Lumina Botanica & Apparel,SKU-FSH-002,99000,Buy
+SKU-FSH-003,SKU-FSH-003,Basic Oversized Tee - Sage Green,All / Finished Goods / Fashion / Tops & Outerwear,35000,0,Guangzhou Apparel Export Ltd.,45,PT. Lumina Botanica & Apparel,SKU-FSH-003,99000,Buy
+SKU-FSH-004,SKU-FSH-004,Linen Blend Shirt - Beige,All / Finished Goods / Fashion / Tops & Outerwear,65000,0,Guangzhou Apparel Export Ltd.,45,PT. Lumina Botanica & Apparel,SKU-FSH-004,179000,Buy
+SKU-FSH-005,SKU-FSH-005,Linen Blend Shirt - Navy,All / Finished Goods / Fashion / Tops & Outerwear,65000,0,Guangzhou Apparel Export Ltd.,45,PT. Lumina Botanica & Apparel,SKU-FSH-005,179000,Buy
+SKU-FSH-006,SKU-FSH-006,High-Waist Wide Leg Pants - Black,All / Finished Goods / Fashion / Bottoms & Dresses,75000,0,Guangzhou Apparel Export Ltd.,45,PT. Lumina Botanica & Apparel,SKU-FSH-006,199000,Buy
+SKU-FSH-007,SKU-FSH-007,High-Waist Wide Leg Pants - Cream,All / Finished Goods / Fashion / Bottoms & Dresses,75000,0,Guangzhou Apparel Export Ltd.,45,PT. Lumina Botanica & Apparel,SKU-FSH-007,199000,Buy
+SKU-FSH-008,SKU-FSH-008,Knit Cardigan - Earth Tone,All / Finished Goods / Fashion / Tops & Outerwear,85000,0,Guangzhou Apparel Export Ltd.,45,PT. Lumina Botanica & Apparel,SKU-FSH-008,229000,Buy
+SKU-FSH-009,SKU-FSH-009,Summer Floral Midi Dress,All / Finished Goods / Fashion / Bottoms & Dresses,95000,0,PT. Garmen Kreatif Bandung,14,PT. Lumina Botanica & Apparel,SKU-FSH-009,249000,Buy
+SKU-FSH-010,SKU-FSH-010,Pleated Midi Skirt - Grey,All / Finished Goods / Fashion / Bottoms & Dresses,70000,0,PT. Garmen Kreatif Bandung,14,PT. Lumina Botanica & Apparel,SKU-FSH-010,189000,Buy
+SKU-FSH-011,SKU-FSH-011,Denim Jacket - Vintage Blue,All / Finished Goods / Fashion / Tops & Outerwear,120000,0,PT. Garmen Kreatif Bandung,14,PT. Lumina Botanica & Apparel,SKU-FSH-011,299000,Buy
+SKU-FSH-012,SKU-FSH-012,Canvas Tote Bag - Minimalist,All / Finished Goods / Fashion / Bags & Accessories,25000,0,PT. Garmen Kreatif Bandung,14,PT. Lumina Botanica & Apparel,SKU-FSH-012,79000,Buy
+SKU-FSH-013,SKU-FSH-013,Corduroy Cap - Olive,All / Finished Goods / Fashion / Bags & Accessories,30000,0,PT. Garmen Kreatif Bandung,14,PT. Lumina Botanica & Apparel,SKU-FSH-013,89000,Buy
+SKU-FSH-014,SKU-FSH-014,Ribbed Tank Top - Black,All / Finished Goods / Fashion / Tops & Outerwear,20000,0,PT. Garmen Kreatif Bandung,14,PT. Lumina Botanica & Apparel,SKU-FSH-014,59000,Buy
+SKU-FSH-015,SKU-FSH-015,Ribbed Tank Top - White,All / Finished Goods / Fashion / Tops & Outerwear,20000,0,PT. Garmen Kreatif Bandung,14,PT. Lumina Botanica & Apparel,SKU-FSH-015,59000,Buy
+RM-PKG-001,RM-PKG-001,Glass Dropper Bottle 30ml,All / Raw Materials & Packaging / Primary Packaging,4500,0,PT. Kemasan Kaca & Plastik,7,PT. Lumina Botanica & Apparel,RM-PKG-001,0,Buy
+RM-PKG-002,RM-PKG-002,Plastic Squeeze Tube 100ml,All / Raw Materials & Packaging / Primary Packaging,3000,0,PT. Kemasan Kaca & Plastik,7,PT. Lumina Botanica & Apparel,RM-PKG-002,0,Buy
+RM-PKG-003,RM-PKG-003,Frosted Acrylic Jar 50g,All / Raw Materials & Packaging / Primary Packaging,4000,0,PT. Kemasan Kaca & Plastik,7,PT. Lumina Botanica & Apparel,RM-PKG-003,0,Buy
+RM-BOX-001,RM-BOX-001,Folding Carton Product Box,All / Raw Materials & Packaging / Secondary Box & Label,2000,0,PT. Kemasan Kaca & Plastik,7,PT. Lumina Botanica & Apparel,RM-BOX-001,0,Buy
+RM-LBL-001,RM-LBL-001,Waterproof Vinyl Sticker Label,All / Raw Materials & Packaging / Secondary Box & Label,500,0,PT. Kemasan Kaca & Plastik,7,PT. Lumina Botanica & Apparel,RM-LBL-001,0,Buy

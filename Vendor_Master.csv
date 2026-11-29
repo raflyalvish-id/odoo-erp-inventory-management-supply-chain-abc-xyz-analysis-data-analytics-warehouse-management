@@ -1,0 +1,6 @@
+Vendor_ID,Vendor_Name,Vendor_Type,Address,NPWP,Quoted_Lead_Time_Days,On_Time_Prob,Base_Defect_Rate
+V001,PT. Maklon Kosmetik Nusantara,Subcontractor,"Jl. Industri Jababeka V No. 12, Bekasi",01.234.567.8-412.000,21,0.92,0.015
+V002,CV. Beauty Skincare Lab,Subcontractor,"Jl. Raya Serpong KM 8, Tangerang",02.345.678.9-415.000,14,0.96,0.01
+V003,Guangzhou Apparel Export Ltd.,FOB Import Supplier,"Baiyun Industrial Zone, Guangzhou",99.000.000.0-000.000,45,0.82,0.045
+V004,PT. Garmen Kreatif Bandung,Local FOB Supplier,"Jl. Soekarno Hatta No. 450, Bandung",03.456.789.0-422.000,14,0.94,0.02
+V005,PT. Kemasan Kaca & Plastik,Raw Material Supplier,"Jl. Daan Mogot KM 18, Jakarta Barat",04.567.890.1-034.000,7,0.98,0.008
